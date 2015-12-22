@@ -1,5 +1,5 @@
-# **Simplr-gulp Config API v2.0.1**
-
+# **simplr-gulp Config API v2.0.1**
+> 
 ## Directories
 ### Source 
 > Project source directory.

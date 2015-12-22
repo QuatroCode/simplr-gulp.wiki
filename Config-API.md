@@ -45,13 +45,13 @@
 * **Default**: `build.js`
 
 ### Include
-> Include packages in bundle.
+> Include packages in [JSPM](http://jspm.io) bundle.
 
 * **Type**: `Array<string>`
 * **Default**: `["css"]`
 
 ### Exclude
-> Exclude packages from bundle.
+> Exclude packages from [JSPM](http://jspm.io) bundle.
 
 * **Type**: `Array<string>`
 * **Default**: `[wwwroot/js/app/**/*]`

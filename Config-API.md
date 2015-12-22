@@ -26,6 +26,7 @@
 
 * **Type**: `string`
 * **Default**: `tsconfig.json`
+
 ### Production
 > Typescript compilation settings file for production.
 

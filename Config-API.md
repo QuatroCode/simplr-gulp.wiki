@@ -33,13 +33,13 @@
 
 ## BundleConfig
 ### AppFile
-> Main app file in `Directories.App` directory.
+> Main app file in [`Directories.App`](#app) directory.
 
 * **Type**: `string`
 * **Default**: `app.js`
 
 ### BuildFile
-> Build file in `Directories.App` directory.
+> Build file in [`Directories.App`](#app) directory.
 
 * **Type**: `string`
 * **Default**: `build.js`

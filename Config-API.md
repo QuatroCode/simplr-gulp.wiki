@@ -56,4 +56,15 @@
 * **Type**: `Array<string>`
 * **Default**: `[wwwroot/js/app/**/*]`
 
-...
+## WebConfig
+> Web config file name in [`Directories.Source`](#source) and  [`Directories.Build`](#build) directories.
+
+* **Type**: `string?`
+* **Default**: `null`
+
+
+## CfgVersion
+> simplr-gulp configuration file version.
+
+* **Type**: `number`
+* **Default**: `2.01`

@@ -1,4 +1,4 @@
-# **simplr-gulp Config API v2.0.1**
+# **simplr-gulp Configuration v2.0.1**
 `gulpconfig.json` file API.
 
 ## Directories

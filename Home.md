@@ -1,4 +1,4 @@
-# Simplr-gulp wiki
+# simplr-gulp wiki
 
 * [README](https://github.com/QuatroCode/simplr-gulp/blob/master/README.md)
-*  [Config API](https://github.com/QuatroCode/simplr-gulp/wiki/Config-API)
+*  [Configuration](https://github.com/QuatroCode/simplr-gulp/wiki/Config-API)

@@ -14,7 +14,7 @@
 * **Default**: `wwwroot`
 
 ### App
-> App folder in `Directories.Build` and `Directories.Build` directories.
+> App folder in [`Directories.Source`](#source) and [`Directories.Build`](#build) directories.
 
 * **Type**: `string`
 * **Default**: `app`

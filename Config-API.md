@@ -1,4 +1,59 @@
-# Simplr-gulp wiki
+# **Simplr-gulp Config API v2.0.1**
 
-* [README](https://github.com/QuatroCode/simplr-gulp/blob/master/README.md)
-*  [CONFIG API]()
+## Directories
+### Source 
+> Project source directory.
+
+* **Type**: `string` 
+* **Default**: `src`
+
+### Build 
+> Project build directory.
+
+* **Type**: `string`
+* **Default**: `wwwroot`
+
+### App
+> App folder in `Directories.Build` and `Directories.Build` directories.
+
+* **Type**: `string`
+* **Default**: `app`
+
+## TypescriptConfig
+### Development
+> Typescript compilation settings file for development.
+
+* **Type**: `string`
+* **Default**: `tsconfig.json`
+### Production
+> Typescript compilation settings file for production.
+
+* **Type**: `string`
+* **Default**: `tsconfig.production.json`
+
+## BundleConfig
+### AppFile
+> Main app file in `Directories.App` directory.
+
+* **Type**: `string`
+* **Default**: `app.js`
+
+### BuildFile
+> Build file in `Directories.App` directory.
+
+* **Type**: `string`
+* **Default**: `build.js`
+
+### Include
+> Include packages in bundle.
+
+* **Type**: `Array<string>`
+* **Default**: `["css"]`
+
+### Exclude
+> Exclude packages from bundle.
+
+* **Type**: `Array<string>`
+* **Default**: `[wwwroot/js/app/**/*]`
+
+...

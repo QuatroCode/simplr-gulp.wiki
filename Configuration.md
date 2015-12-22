@@ -69,4 +69,4 @@
 > simplr-gulp configuration file version.
 
 * **Type**: `number`
-* **Default**: `2.01`
+* **Default**: `2.02`

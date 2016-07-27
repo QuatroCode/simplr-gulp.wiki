@@ -56,7 +56,7 @@
 > Exclude packages from [JSPM](http://jspm.io) bundle.
 
 * **Type**: `Array<string>`
-* **Default**: `[wwwroot/js/app/**/*]`
+* **Default**: `[app/**/*]`
 
 ## WebConfig
 > Web config file name in [`Directories.Source`](#source) and  [`Directories.Build`](#build) directories.
